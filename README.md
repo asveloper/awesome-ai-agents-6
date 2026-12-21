@@ -56,6 +56,7 @@
 - [Google Vertex AI Agent Builder](https://cloud.google.com/vertex-ai) – Managed platform for search, conversation, and tool-using agents.
 - [Botpress Cloud](https://botpress.com/) – Hosted agent creation and deployment platform.
 - [Agent Barn](https://agentbarn.dev) – Open-source control plane for AI agents on your own Kubernetes cluster, with per-agent costs, access controls and audit logs.
+- [Leadsets](https://www.leadsets.ai) – B2B people and company data for AI agents through a REST API and remote MCP server, with search, enrichment, and work email verification.
 
 ## Starter Kits
 
